@@ -1,0 +1,25 @@
+{
+  "name": "eman-collection-offline-mvp",
+  "version": "1.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "android:sync": "cap sync android"
+  },
+  "dependencies": {
+    "dexie": "^4.0.11",
+    "next": "^15.2.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "@capacitor/core": "^7.4.3",
+    "@capacitor/android": "^7.4.3"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3",
+    "@types/node": "^22.13.4",
+    "@types/react": "^19.0.8",
+    "@capacitor/cli": "^7.4.3"
+  }
+}
